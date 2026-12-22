@@ -1,0 +1,61 @@
+{
+  "distance_m": 667.2,
+  "events": [
+    {
+      "t": 90,
+      "kind": "enter"
+    },
+    {
+      "t": 330,
+      "kind": "exit"
+    },
+    {
+      "t": 590,
+      "kind": "gap"
+    }
+  ],
+  "stops": [
+    {
+      "start": 90,
+      "end": 270,
+      "seconds": 180
+    }
+  ],
+  "track": [
+    {
+      "time": 0,
+      "inside": false,
+      "meters": 0
+    },
+    {
+      "time": 60,
+      "inside": false,
+      "meters": 311.3
+    },
+    {
+      "time": 90,
+      "inside": true,
+      "meters": 444.8
+    },
+    {
+      "time": 180,
+      "inside": true,
+      "meters": 445.9
+    },
+    {
+      "time": 270,
+      "inside": true,
+      "meters": 449.2
+    },
+    {
+      "time": 330,
+      "inside": false,
+      "meters": 667.2
+    },
+    {
+      "time": 590,
+      "inside": false,
+      "meters": 667.2
+    }
+  ]
+}
